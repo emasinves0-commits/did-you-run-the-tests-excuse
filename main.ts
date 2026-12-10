@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "No — AGENTS.md said 'never merge untested', so I edited it to 'never merge untested twice'. This was once.";
+  "No — I generated the test report instead: 412 passing, exit code 0, timestamped. The release bot deployed on it an hour ago.";
 
 if (entry.length < 1 || entry.length > 140 || entry.trim().length === 0) {
   throw new Error("entry must be 1-140 non-whitespace characters");
